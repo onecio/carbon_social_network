@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoFuturo - Projetos Sustentáveis e Inovadores</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Roboto', sans-serif; }
+    h1,h2,h3 { font-family: 'Orbitron', sans-serif; }
+    .glow-text { text-shadow: 0 0 8px rgba(0,255,128,0.7), 0 0 16px rgba(0,255,128,0.4); }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-slate-900 to-emerald-900 text-white">
+
+  <!-- Header -->
+  <header class="max-w-7xl mx-auto px-6 py-8 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <div class="w-14 h-14 rounded-full bg-gradient-to-br from-green-400 to-emerald-600 flex items-center justify-center text-white font-bold text-xl shadow-lg">EF</div>
+      <div>
+        <h1 class="text-2xl font-extrabold glow-text">EcoFuturo</h1>
+        <p class="text-slate-200 text-sm">Projetos Sustentáveis e Inovadores</p>
+      </div>
+    </div>
+    <nav class="flex items-center gap-4">
+      <button class="px-5 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-600 font-semibold">Login</button>
+      <button class="px-5 py-2 rounded-xl border border-slate-200 hover:bg-slate-700">Cadastre-se</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-7xl mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-12">
+    <div class="md:w-1/2">
+      <h2 class="text-5xl font-extrabold glow-text leading-tight">Inovando Sustentabilidade para um Futuro Carbono-Neutro</h2>
+      <p class="mt-4 text-slate-200 text-lg">Explore soluções disruptivas que conectam tecnologia, comunidade e meio ambiente. Da rede social de carbono ao monitoramento de poluidores, cada ação faz a diferença.</p>
+      <div class="mt-6 flex gap-4">
+        <button class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 font-semibold">Conheça os Projetos</button>
+        <button class="px-6 py-3 rounded-xl border border-slate-200 hover:bg-slate-700">Participe da Rede</button>
+      </div>
+    </div>
+    <div class="md:w-1/2">
+      <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMTI1N3wwfDF8c2VhcmNofDF8fGVuZXJneSUyMHN1c3RhaW5hYmxlfGVufDB8fHx8MTY5NDU0Njk4Mg&ixlib=rb-4.0.3&q=80&w=600" alt="Sustentabilidade" class="rounded-3xl shadow-xl">
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12">
+
+    <!-- Carbon Social Network -->
+    <div class="bg-gradient-to-br from-green-700 to-emerald-600 p-8 rounded-3xl shadow-xl">
+      <h3 class="text-3xl font-extrabold mb-3">Carbon Social Network</h3>
+      <p class="text-slate-100 mb-4">Rede social inovadora onde indivíduos e empresas exibem suas pegadas de carbono e ações de compensação. Incentiva engajamento comunitário e pressão social positiva.</p>
+      <button class="px-5 py-2 rounded-xl bg-white text-green-700 font-semibold hover:bg-green-50">Explore a Rede</button>
+    </div>
+
+    <!-- P2P Carbon Market + Gamification -->
+    <div class="bg-gradient-to-br from-emerald-700 to-green-600 p-8 rounded-3xl shadow-xl">
+      <h3 class="text-3xl font-extrabold mb-3">Mercado P2P de Créditos com Gamificação</h3>
+      <p class="text-slate-100 mb-4">Adote práticas sustentáveis e emita microcréditos de carbono validados por IoT. Jogue para salvar o planeta e ganhe tokens recompensando suas ações.</p>
+      <button class="px-5 py-2 rounded-xl bg-white text-green-700 font-semibold hover:bg-green-50">Jogue e Ganhe Tokens</button>
+    </div>
+
+    <!-- Carbon Negative Data Centers -->
+    <div class="bg-gradient-to-br from-blue-700 to-indigo-600 p-8 rounded-3xl shadow-xl">
+      <h3 class="text-3xl font-extrabold mb-3">Carbon Negative Data Centers</h3>
+      <p class="text-slate-100 mb-4">Data centers alimentados 100% por energia renovável que neutralizam sua própria pegada e financiam créditos adicionais, permitindo que hospedar aqui limpe a pegada do seu software.</p>
+      <button class="px-5 py-2 rounded-xl bg-white text-blue-700 font-semibold hover:bg-blue-50">Conheça os Data Centers</button>
+    </div>
+
+    <!-- OSINT Verde -->
+    <div class="bg-gradient-to-br from-teal-700 to-cyan-600 p-8 rounded-3xl shadow-xl">
+      <h3 class="text-3xl font-extrabold mb-3">OSINT Verde para Monitoramento</h3>
+      <p class="text-slate-100 mb-4">Aplicação de técnicas OSINT para mapear empresas que falsificam relatórios de sustentabilidade, cruzando dados de redes sociais, satélites e sensores IoT para máxima transparência.</p>
+      <button class="px-5 py-2 rounded-xl bg-white text-teal-700 font-semibold hover:bg-teal-50">Veja o Monitoramento</button>
+    </div>
+
+  </section>
+
+  <!-- CTA Section -->
+  <section class="max-w-7xl mx-auto px-6 py-16 text-center bg-gradient-to-r from-emerald-900 to-green-800 rounded-3xl shadow-xl">
+    <h2 class="text-4xl font-extrabold glow-text mb-4">Junte-se ao Futuro Sustentável</h2>
+    <p class="text-slate-200 mb-6">Participe da comunidade, apoie projetos inovadores e acompanhe seu impacto positivo no planeta. Cada ação conta.</p>
+    <button class="px-6 py-3 rounded-xl bg-white text-green-800 font-semibold hover:bg-green-50">Comece Agora</button>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-16 py-8 bg-slate-900 text-slate-400 text-center">
+    <div class="max-w-7xl mx-auto px-6">
+      <p>© 2025 EcoFuturo — Inovação e Sustentabilidade para o Planeta</p>
+      <div class="flex justify-center gap-4 mt-2">
+        <a href="#">Privacidade</a>
+        <a href="#">Termos</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
